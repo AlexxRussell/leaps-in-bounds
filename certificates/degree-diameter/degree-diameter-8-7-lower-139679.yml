@@ -1,0 +1,23 @@
+constant: degree-diameter-8-7
+bound: lower
+value: 139679
+kind: witness
+witness:
+  format: cayley-metacyclic
+  data:
+    M: 23
+    N: 6073
+    r: 2685
+    connection_set: [[2, 5228], [6, 5806], [7, 3949], [9, 3570], [14, 987], [16, 5308], [17, 5277], [21, 5154]]
+submitted_by: daniel-munro
+date: 2026-12-03
+source: bhakar-2026-10-19
+notes: >-
+  A Cayley graph of the metacyclic group of order 23 x 6073 = 139,679, of degree 8 and diameter 7, from Bhakar,
+  f4t4nt/degree-diameter-graphs, graphs/deg8/dia7/construction.json
+  (https://github.com/f4t4nt/degree-diameter-graphs/blob/937a820799c399f0944772d66200759a9355d361/graphs/deg8/dia7/construction.json).
+  The record for N(8,7) is 139,867, a graph not given as a metacyclic Cayley graph. The source writes the group
+  as Z_6073 semidirect Z_23, with (i, j)(p, s) = (i + p r^j, j + s); its (i, j) is [j, i] here, which reverses
+  the product, and with a connection set closed under inverses the two Cayley graphs are isomorphic. The source
+  gives 4 of the 8 elements, and the inverses were added to complete the set. Converted from the published
+  parameters by an AI agent (Claude Opus 5.5) in a session directed by daniel-munro; neither found the graph.

@@ -1,0 +1,23 @@
+constant: degree-diameter-7-10
+bound: lower
+value: 6641680
+kind: witness
+witness:
+  format: cayley-metacyclic
+  data:
+    M: 80
+    N: 83021
+    r: 4400
+    connection_set: [[3, 21040], [22, 9117], [38, 4907], [40, 74603], [42, 41887], [58, 63695], [77, 82429]]
+submitted_by: daniel-munro
+date: 2026-12-03
+notes: >-
+  A Cayley graph of the metacyclic group of order 80 x 83021 = 6,641,680, of degree 7 and diameter 10, from
+  Bhakar, f4t4nt/degree-diameter-graphs, graphs/deg7/dia10/construction.json
+  (https://github.com/f4t4nt/degree-diameter-graphs/blob/937a820799c399f0944772d66200759a9355d361/graphs/deg7/dia10/construction.json).
+  The record for N(7,10) is 6,645,690, a graph not given as a metacyclic Cayley graph. The source writes the
+  group as Z_83021 semidirect Z_80, with (i, j)(p, s) = (i + p r^j, j + s); its (i, j) is [j, i] here, which
+  reverses the product, and with a connection set closed under inverses the two Cayley graphs are isomorphic.
+  The source gives 4 of the 7 elements, and the inverses were added to complete the set. Converted from the
+  published parameters by an AI agent (Claude Opus 5.5) in a session directed by daniel-munro; neither found the
+  graph.

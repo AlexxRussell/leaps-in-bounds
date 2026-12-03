@@ -1,0 +1,24 @@
+constant: degree-diameter-18-6
+bound: lower
+value: 174564
+kind: witness
+witness:
+  format: cayley-metacyclic
+  data:
+    M: 12
+    N: 14547
+    r: 658
+    connection_set: [[1, 2350], [1, 12612], [1, 13579], [2, 4753], [2, 10255], [3, 13363], [4, 8674], [5, 6029],
+                     [6, 1736], [6, 13930], [7, 8725], [8, 4352], [9, 13736], [10, 242], [10, 3950], [11, 7076],
+                     [11, 8309], [11, 11079]]
+submitted_by: daniel-munro
+date: 2026-12-03
+source: rajiv-2026-08
+notes: >-
+  A Cayley graph of the metacyclic group of order 12 x 14547 = 174,564, of degree 18 and diameter 5, from Rajiv,
+  zenodo.22073603, witnesses/mc_d18_k5_n174564.json (https://doi.org/10.5281/zenodo.22073603). It is a graph for
+  N(18,5), so also of degree at most 18 and diameter at most 6; the record for N(18,6) is 4,022,340. The source
+  writes the group as Z_14547 semidirect Z_12, with (i, j)(p, s) = (i + p r^j, j + s); its (i, j) is [j, i]
+  here, which reverses the product, and with a connection set closed under inverses the two Cayley graphs are
+  isomorphic. The source gives the whole connection set. Converted from the published parameters by an AI agent
+  (Claude Opus 5.5) in a session directed by daniel-munro; neither found the graph.

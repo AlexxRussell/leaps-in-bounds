@@ -1,0 +1,24 @@
+constant: degree-diameter-17-6
+bound: lower
+value: 142044
+kind: witness
+witness:
+  format: cayley-metacyclic
+  data:
+    M: 12
+    N: 11837
+    r: 2615
+    connection_set: [[1, 4299], [1, 9038], [2, 9448], [3, 351], [3, 2514], [4, 2326], [4, 10415], [5, 9300],
+                     [6, 3059], [7, 2742], [8, 3370], [8, 3558], [9, 6222], [9, 11178], [10, 2150], [11, 3855],
+                     [11, 4247]]
+submitted_by: daniel-munro
+date: 2026-12-03
+source: rajiv-2026-08
+notes: >-
+  A Cayley graph of the metacyclic group of order 12 x 11837 = 142,044, of degree 17 and diameter 5, from Rajiv,
+  zenodo.22073603, witnesses/mc_d17_k5_n142044.json (https://doi.org/10.5281/zenodo.22073603). It is a graph for
+  N(17,5), so also of degree at most 17 and diameter at most 6; the record for N(17,6) is 3,217,872. The source
+  writes the group as Z_11837 semidirect Z_12, with (i, j)(p, s) = (i + p r^j, j + s); its (i, j) is [j, i]
+  here, which reverses the product, and with a connection set closed under inverses the two Cayley graphs are
+  isomorphic. The source gives the whole connection set. Converted from the published parameters by an AI agent
+  (Claude Opus 5.5) in a session directed by daniel-munro; neither found the graph.

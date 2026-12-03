@@ -1,0 +1,23 @@
+constant: degree-diameter-7-8
+bound: lower
+value: 264440
+kind: witness
+witness:
+  format: cayley-metacyclic
+  data:
+    M: 40
+    N: 6611
+    r: 193
+    connection_set: [[4, 1], [6, 2638], [9, 4755], [20, 0], [31, 3909], [34, 6035], [36, 633]]
+submitted_by: daniel-munro
+date: 2026-12-03
+source: bhakar-2026-10
+notes: >-
+  A Cayley graph of the metacyclic group of order 40 x 6611 = 264,440, of degree 7 and diameter 8, from Bhakar,
+  f4t4nt/degree-diameter-graphs, graphs/deg7/dia8/construction.json
+  (https://github.com/f4t4nt/degree-diameter-graphs/blob/937a820799c399f0944772d66200759a9355d361/graphs/deg7/dia8/construction.json).
+  The record for N(7,8) is 267,512, a graph not given as a metacyclic Cayley graph. The source writes the group
+  as Z_6611 semidirect Z_40, with (i, j)(p, s) = (i + p r^j, j + s); its (i, j) is [j, i] here, which reverses
+  the product, and with a connection set closed under inverses the two Cayley graphs are isomorphic. The source
+  gives 4 of the 7 elements, and the inverses were added to complete the set. Converted from the published
+  parameters by an AI agent (Claude Opus 5.5) in a session directed by daniel-munro; neither found the graph.

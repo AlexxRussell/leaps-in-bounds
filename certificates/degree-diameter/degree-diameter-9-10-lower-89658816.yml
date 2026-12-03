@@ -1,0 +1,23 @@
+constant: degree-diameter-9-10
+bound: lower
+value: 89658816
+kind: witness
+witness:
+  format: cayley-metacyclic
+  data:
+    M: 192
+    N: 466973
+    r: 72763
+    connection_set: [[25, 278035], [27, 409342], [67, 388986], [74, 203248], [96, 366639], [118, 391383],
+                     [125, 206323], [165, 77100], [167, 14909]]
+submitted_by: daniel-munro
+date: 2026-12-03
+source: yugeswardeenoo-2026-10-31
+notes: >-
+  A Cayley graph of the metacyclic group of order 192 x 466973 = 89,658,816, of degree 9 and diameter 10, from
+  Yugeswardeenoo, zenodo.23837962, deg9_diam10_n89658816.json (https://zenodo.org/records/23837962). It is the
+  current record. The source writes the group as Z_466973 semidirect Z_192, with (i, j)(p, s) = (i + p r^j, j +
+  s); its (i, j) is [j, i] here, which reverses the product, and with a connection set closed under inverses the
+  two Cayley graphs are isomorphic. The source gives 5 of the 9 elements, and the inverses were added to
+  complete the set. Converted from the published parameters by an AI agent (Claude Opus 5.5) in a session
+  directed by daniel-munro; neither found the graph.

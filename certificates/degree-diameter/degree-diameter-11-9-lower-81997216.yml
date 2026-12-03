@@ -1,0 +1,23 @@
+constant: degree-diameter-11-9
+bound: lower
+value: 81997216
+kind: witness
+witness:
+  format: cayley-metacyclic
+  data:
+    M: 224
+    N: 366059
+    r: 9917
+    connection_set: [[5, 208352], [13, 178892], [24, 93162], [85, 279273], [105, 6811], [112, 247938], [119, 236689],
+                     [139, 34066], [200, 259796], [211, 14855], [219, 171622]]
+submitted_by: daniel-munro
+date: 2026-12-03
+source: yugeswardeenoo-2026-11-08
+notes: >-
+  A Cayley graph of the metacyclic group of order 224 x 366059 = 81,997,216, of degree 11 and diameter 9, from
+  Yugeswardeenoo, zenodo.24064364, deg11_diam9_n81997216.json (https://zenodo.org/records/24064364). It is the
+  current record. The source writes the group as Z_366059 semidirect Z_224, with (i, j)(p, s) = (i + p r^j, j +
+  s); its (i, j) is [j, i] here, which reverses the product, and with a connection set closed under inverses the
+  two Cayley graphs are isomorphic. The source gives 6 of the 11 elements, and the inverses were added to
+  complete the set. Converted from the published parameters by an AI agent (Claude Opus 5.5) in a session
+  directed by daniel-munro; neither found the graph.

@@ -1,0 +1,25 @@
+constant: degree-diameter-13-7
+bound: lower
+value: 3691038
+kind: witness
+witness:
+  format: cayley-metacyclic
+  data:
+    M: 78
+    N: 47321
+    r: 3981
+    connection_set: [[11, 27810], [12, 46989], [28, 23110], [31, 28946], [32, 30322], [37, 25477], [39, 46136],
+                     [41, 37808], [46, 28724], [47, 39815], [50, 13538], [66, 44028], [67, 7260]]
+submitted_by: daniel-munro
+date: 2026-12-03
+source: bhakar-2026-10
+notes: >-
+  A Cayley graph of the metacyclic group of order 78 x 47321 = 3,691,038, of degree 13 and diameter 7, from
+  Bhakar, f4t4nt/degree-diameter-graphs, graphs/deg13/dia7/construction.json
+  (https://github.com/f4t4nt/degree-diameter-graphs/blob/937a820799c399f0944772d66200759a9355d361/graphs/deg13/dia7/construction.json).
+  The record for N(13,7) is 3,719,898, a graph not given as a metacyclic Cayley graph. The source writes the
+  group as Z_47321 semidirect Z_78, with (i, j)(p, s) = (i + p r^j, j + s); its (i, j) is [j, i] here, which
+  reverses the product, and with a connection set closed under inverses the two Cayley graphs are isomorphic.
+  The source gives 7 of the 13 elements, and the inverses were added to complete the set. Converted from the
+  published parameters by an AI agent (Claude Opus 5.5) in a session directed by daniel-munro; neither found the
+  graph.

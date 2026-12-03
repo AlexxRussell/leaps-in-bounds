@@ -1,0 +1,23 @@
+constant: degree-diameter-8-8
+bound: lower
+value: 802890
+kind: witness
+witness:
+  format: cayley-metacyclic
+  data:
+    M: 90
+    N: 8921
+    r: 237
+    connection_set: [[10, 2812], [19, 2784], [31, 7422], [44, 8137], [46, 8199], [59, 4780], [71, 8915], [80, 4063]]
+submitted_by: daniel-munro
+date: 2026-12-03
+source: bhakar-2026-10-23
+notes: >-
+  A Cayley graph of the metacyclic group of order 90 x 8921 = 802,890, of degree 8 and diameter 8, from Bhakar,
+  f4t4nt/degree-diameter-graphs, graphs/deg8/dia8/construction.json
+  (https://github.com/f4t4nt/degree-diameter-graphs/blob/937a820799c399f0944772d66200759a9355d361/graphs/deg8/dia8/construction.json).
+  It is the current record. The source writes the group as Z_8921 semidirect Z_90, with (i, j)(p, s) = (i + p
+  r^j, j + s); its (i, j) is [j, i] here, which reverses the product, and with a connection set closed under
+  inverses the two Cayley graphs are isomorphic. The source gives 4 of the 8 elements, and the inverses were
+  added to complete the set. Converted from the published parameters by an AI agent (Claude Opus 5.5) in a
+  session directed by daniel-munro; neither found the graph.

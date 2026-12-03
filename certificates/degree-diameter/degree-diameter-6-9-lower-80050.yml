@@ -1,0 +1,24 @@
+constant: degree-diameter-6-9
+bound: lower
+value: 80050
+kind: witness
+witness:
+  format: cayley-metacyclic
+  data:
+    M: 25
+    N: 3202
+    r: 1419
+    connection_set: [[1, 1], [5, 1], [11, 350], [14, 478], [20, 3039], [24, 2683]]
+submitted_by: daniel-munro
+date: 2026-12-03
+source: bhakar-2026-10
+notes: >-
+  A Cayley graph of the metacyclic group of order 25 x 3202 = 80,050, of degree 6 and diameter 8, from Bhakar,
+  f4t4nt/degree-diameter-graphs, graphs/deg6/dia8/construction.json
+  (https://github.com/f4t4nt/degree-diameter-graphs/blob/937a820799c399f0944772d66200759a9355d361/graphs/deg6/dia8/construction.json).
+  It is a graph for N(6,8), so also of degree at most 6 and diameter at most 9; the record for N(6,9) is
+  331,387. The source writes the group as Z_3202 semidirect Z_25, with (i, j)(p, s) = (i + p r^j, j + s); its
+  (i, j) is [j, i] here, which reverses the product, and with a connection set closed under inverses the two
+  Cayley graphs are isomorphic. The source gives 3 of the 6 elements, and the inverses were added to complete
+  the set. Converted from the published parameters by an AI agent (Claude Opus 5.5) in a session directed by
+  daniel-munro; neither found the graph.

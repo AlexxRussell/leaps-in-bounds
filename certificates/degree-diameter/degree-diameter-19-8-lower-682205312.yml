@@ -1,0 +1,24 @@
+constant: degree-diameter-19-8
+bound: lower
+value: 682205312
+kind: witness
+witness:
+  format: cayley-metacyclic
+  data:
+    M: 128
+    N: 5329729
+    r: 2365505
+    connection_set: [[14, 855377], [19, 5297628], [20, 5206934], [28, 4249464], [42, 5071749], [49, 4315630],
+                     [53, 2362996], [58, 1845821], [62, 1923219], [64, 4372331], [66, 5072053], [70, 1761701],
+                     [75, 383048], [79, 1248539], [86, 2163237], [100, 3958977], [108, 5189065], [109, 4617232],
+                     [114, 3728349]]
+submitted_by: daniel-munro
+date: 2026-12-03
+source: rajiv-2026-10
+notes: >-
+  A Cayley graph of the metacyclic group of order 128 x 5329729 = 682,205,312, of degree 19 and diameter 8, from
+  Rajiv, zenodo.23788455, witnesses/mc_d19_k8_n682205312.json (https://doi.org/10.5281/zenodo.23788455). It is
+  the current record. The source writes the group as Z_5329729 semidirect Z_128, with (i, j)(p, s) = (i + p r^j,
+  j + s); its (i, j) is [j, i] here, which reverses the product, and with a connection set closed under inverses
+  the two Cayley graphs are isomorphic. The source gives the whole connection set. Converted from the published
+  parameters by an AI agent (Claude Opus 5.5) in a session directed by daniel-munro; neither found the graph.

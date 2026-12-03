@@ -1,0 +1,23 @@
+constant: degree-diameter-18-8
+bound: lower
+value: 455904533
+kind: witness
+witness:
+  format: cayley-metacyclic
+  data:
+    M: 301
+    N: 1514633
+    r: 1136930
+    connection_set: [[32, 26398], [38, 593734], [46, 662079], [59, 1459600], [64, 932309], [70, 331959], [95, 777507],
+                     [118, 1459466], [125, 1043206], [176, 30883], [183, 307003], [206, 960264], [231, 1169980],
+                     [237, 129715], [242, 630930], [255, 1406831], [263, 494795], [269, 897739]]
+submitted_by: daniel-munro
+date: 2026-12-03
+source: rajiv-2026-10
+notes: >-
+  A Cayley graph of the metacyclic group of order 301 x 1514633 = 455,904,533, of degree 18 and diameter 8, from
+  Rajiv, zenodo.23788455, witnesses/mc_d18_k8_n455904533.json (https://doi.org/10.5281/zenodo.23788455). It is
+  the current record. The source writes the group as Z_1514633 semidirect Z_301, with (i, j)(p, s) = (i + p r^j,
+  j + s); its (i, j) is [j, i] here, which reverses the product, and with a connection set closed under inverses
+  the two Cayley graphs are isomorphic. The source gives the whole connection set. Converted from the published
+  parameters by an AI agent (Claude Opus 5.5) in a session directed by daniel-munro; neither found the graph.

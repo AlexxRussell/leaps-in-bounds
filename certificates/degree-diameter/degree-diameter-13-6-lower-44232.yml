@@ -1,0 +1,23 @@
+constant: degree-diameter-13-6
+bound: lower
+value: 44232
+kind: witness
+witness:
+  format: cayley-metacyclic
+  data:
+    M: 24
+    N: 1843
+    r: 64
+    connection_set: [[1, 992], [7, 916], [9, 1133], [9, 1624], [10, 820], [11, 1212], [12, 57], [13, 1035],
+                     [14, 1259], [15, 884], [15, 1166], [17, 1419], [23, 906]]
+submitted_by: daniel-munro
+date: 2026-12-03
+source: rajiv-2026-09b
+notes: >-
+  A Cayley graph of the metacyclic group of order 24 x 1843 = 44,232, of degree 13 and diameter 5, from Rajiv,
+  zenodo.22928337, witnesses/mc_d13_k5_n44232.json (https://doi.org/10.5281/zenodo.22928337). It is a graph for
+  N(13,5), so also of degree at most 13 and diameter at most 6; the record for N(13,6) is 538,740. The source
+  writes the group as Z_1843 semidirect Z_24, with (i, j)(p, s) = (i + p r^j, j + s); its (i, j) is [j, i] here,
+  which reverses the product, and with a connection set closed under inverses the two Cayley graphs are
+  isomorphic. The source gives the whole connection set. Converted from the published parameters by an AI agent
+  (Claude Opus 5.5) in a session directed by daniel-munro; neither found the graph.

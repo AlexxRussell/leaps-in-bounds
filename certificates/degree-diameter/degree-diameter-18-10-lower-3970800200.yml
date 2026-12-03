@@ -1,0 +1,24 @@
+constant: degree-diameter-18-10
+bound: lower
+value: 3970800200
+kind: witness
+witness:
+  format: cayley-metacyclic
+  data:
+    M: 200
+    N: 19854001
+    r: 8726084
+    connection_set: [[33, 8315834], [59, 13994627], [60, 8961269], [70, 10797801], [76, 8531242], [87, 7182126],
+                     [89, 16460558], [94, 4027761], [100, 13179432], [106, 5452393], [111, 3674756], [113, 1400235],
+                     [124, 6577150], [130, 18563419], [140, 7892318], [141, 5896832], [167, 8454037]]
+submitted_by: daniel-munro
+date: 2026-12-03
+source: rajiv-2026-10
+notes: >-
+  A Cayley graph of the metacyclic group of order 200 x 19854001 = 3,970,800,200, of degree 17 and diameter 9,
+  from Rajiv, zenodo.23788455, witnesses/mc_d17_k9_n3970800200.json (https://doi.org/10.5281/zenodo.23788455).
+  It is a graph for N(17,9), so also of degree at most 18 and diameter at most 10; the record for N(18,10) is
+  90,017,766,839. The source writes the group as Z_19854001 semidirect Z_200, with (i, j)(p, s) = (i + p r^j, j
+  + s); its (i, j) is [j, i] here, which reverses the product, and with a connection set closed under inverses
+  the two Cayley graphs are isomorphic. The source gives the whole connection set. Converted from the published
+  parameters by an AI agent (Claude Opus 5.5) in a session directed by daniel-munro; neither found the graph.

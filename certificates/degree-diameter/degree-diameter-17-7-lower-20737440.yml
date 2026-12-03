@@ -1,0 +1,23 @@
+constant: degree-diameter-17-7
+bound: lower
+value: 20737440
+kind: witness
+witness:
+  format: cayley-metacyclic
+  data:
+    M: 96
+    N: 216015
+    r: 4319
+    connection_set: [[1, 5017], [4, 19517], [5, 214154], [21, 125571], [26, 11355], [36, 12923], [38, 26493],
+                     [43, 207742], [48, 43065], [53, 116347], [58, 40002], [60, 53242], [70, 6660], [75, 34506],
+                     [91, 23579], [92, 173023], [95, 76972]]
+submitted_by: daniel-munro
+date: 2026-12-03
+source: rajiv-2026-09d
+notes: >-
+  A Cayley graph of the metacyclic group of order 96 x 216015 = 20,737,440, of degree 17 and diameter 7, from
+  Rajiv, zenodo.23057003, witnesses/mc_d17_k7_n20737440.json (https://doi.org/10.5281/zenodo.23057003). It is
+  the current record. The source writes the group as Z_216015 semidirect Z_96, with (i, j)(p, s) = (i + p r^j, j
+  + s); its (i, j) is [j, i] here, which reverses the product, and with a connection set closed under inverses
+  the two Cayley graphs are isomorphic. The source gives the whole connection set. Converted from the published
+  parameters by an AI agent (Claude Opus 5.5) in a session directed by daniel-munro; neither found the graph.

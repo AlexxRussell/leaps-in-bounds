@@ -1,0 +1,23 @@
+constant: degree-diameter-14-6
+bound: lower
+value: 61887
+kind: witness
+witness:
+  format: cayley-metacyclic
+  data:
+    M: 21
+    N: 2947
+    r: 149
+    connection_set: [[1, 46], [2, 568], [3, 1444], [6, 1794], [8, 1674], [10, 981], [10, 2348], [11, 724], [11, 1087],
+                     [13, 1027], [15, 159], [18, 201], [19, 817], [20, 2294]]
+submitted_by: daniel-munro
+date: 2026-12-03
+source: rajiv-2026-09b
+notes: >-
+  A Cayley graph of the metacyclic group of order 21 x 2947 = 61,887, of degree 14 and diameter 5, from Rajiv,
+  zenodo.22928337, witnesses/mc_d14_k5_n61887.json (https://doi.org/10.5281/zenodo.22928337). It is a graph for
+  N(14,5), so also of degree at most 14 and diameter at most 6; the record for N(14,6) is 825,086. The source
+  writes the group as Z_2947 semidirect Z_21, with (i, j)(p, s) = (i + p r^j, j + s); its (i, j) is [j, i] here,
+  which reverses the product, and with a connection set closed under inverses the two Cayley graphs are
+  isomorphic. The source gives the whole connection set. Converted from the published parameters by an AI agent
+  (Claude Opus 5.5) in a session directed by daniel-munro; neither found the graph.

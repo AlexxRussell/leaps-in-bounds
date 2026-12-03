@@ -1,0 +1,21 @@
+constant: degree-diameter-16-10
+bound: lower
+value: 3792687274
+kind: witness
+witness:
+  format: cayley-metacyclic
+  data:
+    M: 982
+    N: 3862207
+    r: 2648227
+    connection_set: [[181, 3114444], [212, 382549], [303, 3540523], [313, 3106168], [345, 43352], [444, 390075],
+                     [491, 3295016], [538, 3464290], [637, 577292], [669, 686985], [679, 1249758], [770, 3711250],
+                     [801, 3521415]]
+submitted_by: daniel-munro
+date: 2026-12-03
+source: taghiyev-2026
+notes: >-
+  The Cayley graph of degree-diameter-13-10-lower-3792687274, of degree 13 and diameter 10, so also of degree at
+  most 16 and diameter at most 10. The record for N(16,10) is 30,204,056,429, beyond the 4,000,000,000 vertices
+  this format allows. Converted from the published parameters by an AI agent (Claude Opus 5.5) in a session
+  directed by daniel-munro; neither found the graph.

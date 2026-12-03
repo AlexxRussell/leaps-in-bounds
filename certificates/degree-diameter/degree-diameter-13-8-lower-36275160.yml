@@ -1,0 +1,25 @@
+constant: degree-diameter-13-8
+bound: lower
+value: 36275160
+kind: witness
+witness:
+  format: cayley-metacyclic
+  data:
+    M: 120
+    N: 302293
+    r: 7818
+    connection_set: [[3, 129522], [18, 366], [25, 218857], [27, 47580], [44, 71547], [56, 34159], [60, 164125],
+                     [64, 18436], [76, 241321], [93, 51962], [95, 253612], [102, 238810], [117, 110941]]
+submitted_by: daniel-munro
+date: 2026-12-03
+source: bhakar-2026-10
+notes: >-
+  A Cayley graph of the metacyclic group of order 120 x 302293 = 36,275,160, of degree 13 and diameter 8, from
+  Bhakar, f4t4nt/degree-diameter-graphs, graphs/deg13/dia8/construction.json
+  (https://github.com/f4t4nt/degree-diameter-graphs/blob/937a820799c399f0944772d66200759a9355d361/graphs/deg13/dia8/construction.json).
+  The record for N(13,8) is 36,479,250, a graph not given as a metacyclic Cayley graph. The source writes the
+  group as Z_302293 semidirect Z_120, with (i, j)(p, s) = (i + p r^j, j + s); its (i, j) is [j, i] here, which
+  reverses the product, and with a connection set closed under inverses the two Cayley graphs are isomorphic.
+  The source gives 7 of the 13 elements, and the inverses were added to complete the set. Converted from the
+  published parameters by an AI agent (Claude Opus 5.5) in a session directed by daniel-munro; neither found the
+  graph.

@@ -1,0 +1,24 @@
+constant: degree-diameter-10-9
+bound: lower
+value: 34913494
+kind: witness
+witness:
+  format: cayley-metacyclic
+  data:
+    M: 154
+    N: 226711
+    r: 8084
+    connection_set: [[1, 206671], [9, 124057], [45, 17400], [67, 52646], [74, 48393], [80, 47952], [87, 57429],
+                     [109, 54189], [145, 42957], [153, 44537]]
+submitted_by: daniel-munro
+date: 2026-12-03
+source: bhakar-2026-10-19
+notes: >-
+  A Cayley graph of the metacyclic group of order 154 x 226711 = 34,913,494, of degree 10 and diameter 9, from
+  Bhakar, f4t4nt/degree-diameter-graphs, graphs/deg10/dia9/construction.json
+  (https://github.com/f4t4nt/degree-diameter-graphs/blob/937a820799c399f0944772d66200759a9355d361/graphs/deg10/dia9/construction.json).
+  It is the current record. The source writes the group as Z_226711 semidirect Z_154, with (i, j)(p, s) = (i + p
+  r^j, j + s); its (i, j) is [j, i] here, which reverses the product, and with a connection set closed under
+  inverses the two Cayley graphs are isomorphic. The source gives 5 of the 10 elements, and the inverses were
+  added to complete the set. Converted from the published parameters by an AI agent (Claude Opus 5.5) in a
+  session directed by daniel-munro; neither found the graph.

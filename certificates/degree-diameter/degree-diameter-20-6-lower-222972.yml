@@ -1,0 +1,24 @@
+constant: degree-diameter-20-6
+bound: lower
+value: 222972
+kind: witness
+witness:
+  format: cayley-metacyclic
+  data:
+    M: 12
+    N: 18581
+    r: 3520
+    connection_set: [[1, 2437], [1, 5850], [1, 10022], [2, 6105], [2, 12811], [3, 16194], [4, 14734], [4, 16512],
+                     [5, 1519], [6, 16949], [7, 15226], [8, 1389], [8, 9848], [9, 5974], [10, 4223], [10, 8107],
+                     [11, 4312], [11, 7019], [11, 12571]]
+submitted_by: daniel-munro
+date: 2026-12-03
+source: rajiv-2026-09b
+notes: >-
+  A Cayley graph of the metacyclic group of order 12 x 18581 = 222,972, of degree 19 and diameter 5, from Rajiv,
+  zenodo.22928337, witnesses/mc_d19_k5_n222972.json (https://doi.org/10.5281/zenodo.22928337). It is a graph for
+  N(19,5), so also of degree at most 20 and diameter at most 6; the record for N(20,6) is 8,947,848. The source
+  writes the group as Z_18581 semidirect Z_12, with (i, j)(p, s) = (i + p r^j, j + s); its (i, j) is [j, i]
+  here, which reverses the product, and with a connection set closed under inverses the two Cayley graphs are
+  isomorphic. The source gives the whole connection set. Converted from the published parameters by an AI agent
+  (Claude Opus 5.5) in a session directed by daniel-munro; neither found the graph.
