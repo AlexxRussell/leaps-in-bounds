@@ -145,15 +145,15 @@ Worth knowing for the next review:
 
 ## More metacyclic Cayley witnesses, from three authors' parameters (2026-12-03)
 
-56 constants that were certified at 4000 were raised with `cayley-metacyclic` witnesses converted from published parameters, including graphs below the record, since even those are far closer than 4000 and take a few lines each:
+38 constants that were certified at 4000 were raised with `cayley-metacyclic` witnesses converted from published parameters, including graphs below the record, since even those are far closer than 4000 and take a few lines each:
 
-- Bhakar's repository (f4t4nt/degree-diameter-graphs, commit 937a820), `graphs/degD/diaK/construction.json` with `"type": "cayley"` and a metacyclic group: 18 of its graphs are used. The rest of the repository is lifts (`"type": "lift"` or `route_chart_lift`) and edge lists. It has no licence file; only the parameters were used.
+- Bhakar's repository (f4t4nt/degree-diameter-graphs, commit 937a820), `graphs/degD/diaK/construction.json` with `"type": "cayley"` and a metacyclic group: 10 of its graphs are used. The rest of the repository is lifts (`"type": "lift"` or `route_chart_lift`) and edge lists. It has no licence file; only the parameters were used.
 - Yugeswardeenoo's parameter files (`.json`, `h = 1`) in his Zenodo deposits, CC BY 4.0: 3 used, (9,10), (11,9) and (14,8), all records. His graphs at diameters 5 to 8 are deposited only as adjacency lists, and the one `h = 2` file, (7,5) 2810, is a two-copy lift.
-- Rajiv's `witnesses/mc_*.json` inside `data-and-verification.zip` in his Zenodo deposits (zenodo.22073603, 22928337, 23057003 and 23788455), CC BY 4.0. These give the whole connection set; 15 are used, and the other two sources give half.
+- Rajiv's `witnesses/mc_*.json` inside `data-and-verification.zip` in his Zenodo deposits (zenodo.22073603, 22928337, 23057003 and 23788455), CC BY 4.0. These give the whole connection set; 9 are used, and the other two sources give half.
 
 All three write the group as Z_N ⋊ Z_M with (i, j)(p, s) = (i + p r^j, j + s), the opposite of the format's convention: their (i, j) is [j, i] here (M is the acting cyclic group). Rajiv encodes (a, b) as a + m b, Yugeswardeenoo (i, j) as j m + i, and Bhakar writes x^i y^j.
 
-For each constant the largest candidate of degree at most d and diameter at most k, and of at most `MAX_CAYLEY_VERTICES` vertices, was taken, so 25 of the 56 use a graph for a smaller degree or diameter, among them the existing (13,10) certificate for (14..16,10) and Rajiv's (17,9) 3,970,800,200 for (18..20,9) and (17..20,10). 20 are the current record. The rest are below it, mostly because the record graph is a lift, a graph given only as an edge list, or over 4 billion vertices.
+For each constant the largest candidate of degree at most d and diameter at most k, and of at most `MAX_CAYLEY_VERTICES` vertices, was taken, so 25 of the 38 use a graph for a smaller degree or diameter, among them the existing (13,10) certificate for (14..16,10) and Rajiv's (17,9) 3,970,800,200 for (18..20,9) and (17..20,10). 3 are the current record, (9,10), (11,9) and (14,8). Another 18 constants had the same graph converted at the same time by himin397, who also certified (6,8) 80190 from an edge list, so those were left out here: 17 of them are records at diameters 5 to 9 from Rajiv and Bhakar. The rest are below it, mostly because the record graph is a lift, a graph given only as an edge list, or over 4 billion vertices.
 
 What is still at or near 4000, or well below its record, and why:
 
