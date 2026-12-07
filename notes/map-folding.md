@@ -30,6 +30,21 @@ An exact count for the trusted map folding predicate via canonical cyclic cuts, 
 - For 3 × 5, direct column-first insertion and transposed row-first insertion have the same frontier sizes and the same multisets of rules at each step. The transpose uses the existing correctness theorem and avoids a separate column-first relabeling proof. An independent C++ search inserted into every linear stack gap, checking crossings of explicit crease pairs, and reproduced both counts.
 - Replay times grow with the count: about 4.5 minutes for 2 × 8 and 5 minutes for 4 × 4, split into blocks of frontier states that Lake builds in parallel.
 
+## Lean upper bounds by sub-rectangle block decomposition
+
+For any $r \times s$ sub-rectangle embedded inside an $m \times n$ map at offset $(r_0, c_0)$, restricting a folding $\ell : \mathrm{Fin}\ m \times \mathrm{Fin}\ n \simeq \mathrm{Fin}(mn)$ to the sub-rectangle and replacing its occupied levels by their relative ranks in $\mathrm{Fin}(rs)$ yields a valid folding of the $r \times s$ map: shifting row or column indices by a constant preserves crease parity, and any strictly monotone order isomorphism preserves the `Cross` predicate.
+
+Splitting an $(m_1 + m_2) \times n$ map horizontally into an $m_1 \times n$ block and an $m_2 \times n$ block induces an injection from valid foldings into triples consisting of (1) the subset of $m_1 n$ levels occupied by the first block (which determines the complementary level set of the second block), (2) the restricted folding of the first block, and (3) the restricted folding of the second block. This yields the binary counting inequalities
+$$F(m_1 + m_2, n) \le \binom{(m_1 + m_2)n}{m_1 n} F(m_1, n) F(m_2, n),$$
+$$F(m, n_1 + n_2) \le \binom{m(n_1 + n_2)}{m n_1} F(m, n_1) F(m, n_2),$$
+where the vertical split follows immediately from the horizontal split and `MapFoldingTranspose.count_transpose`. Applying these inequalities recursively along any guillotine partition of $m \times n$ into blocks $\{r_i \times s_i\}$ gives the multinomial upper bound
+$$F(m, n) \le \frac{(mn)!}{\prod_i (r_i s_i)!} \prod_i U(r_i, s_i)$$
+from any certified upper bounds $U(r_i, s_i) \ge F(r_i, s_i)$.
+
+In Lean 4, `LeapsInBounds.Proofs.MapFoldingBlocks` proves the restriction theorem and binary-split combinators, and `LeapsInBounds.Proofs.MapFoldingBlocksBounds` applies them recursively using previously certified small map and stamp upper bounds (`1×1` through `1×8`, `2×2` through `2×8`, `3×4`, `3×5`, and `4×4`).
+
+Lunnon's "Multi-dimensional map-folding" (*The Computer Journal* 14(1), 1971) gives no finite upper bounds of this kind for these sizes.
+
 ## Trivial upper bound
 
 (mn)! in Lean (`MapFoldingFactorial.lean`, using `StampFoldingSmall.count_le`). The factorial is checked by `rfl` with `maxRecDepth` raised, about a second for 126!.
