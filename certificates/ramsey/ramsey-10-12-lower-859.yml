@@ -24,7 +24,7 @@ notes: >-
   all 317,206 pairs of the core shift automorphism), plus tightness controls confirming concrete 9-clique and
   independent 11-set witnesses. Data and checkers: github.com/AlexxRussell/ramsey-lower-bounds.
 attestation:
-  by: Alexander Russell
+  by: AlexxRussell
   checker: https://github.com/AlexxRussell/ramsey-lower-bounds/blob/0290c21ef1e17b917bb46c6715511ab840a4472d/check/checker_bb.cpp
   evidence: https://github.com/AlexxRussell/ramsey-lower-bounds/blob/0290c21ef1e17b917bb46c6715511ab840a4472d/R10_12_K858.g6
   command: g++ -O3 -std=c++20 -pthread -o checker_bb check/checker_bb.cpp && ./checker_bb R10_12_K858.g6 --color 1 --target 10 && ./checker_bb R10_12_K858.g6 --color 2 --target 12 --split 797 --core-free 10
